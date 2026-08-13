@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUKKY HAIR SALOON | Wadala, Mumbai</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- WELCOME POPUP -->
+<div class="popup" id="welcomePopup">
+  <div class="popup-box">
+    <button class="close" onclick="closePopup()">×</button>
+
+    <div class="scissors">✂</div>
+
+    <small>WELCOME TO</small>
+
+    <h2>
+      LUKKY
+      <span>HAIR SALOON</span>
+    </h2>
+
+    <p>
+      Professional Men's Grooming<br>
+      Wadala, Mumbai
+    </p>
+
+    <p>
+      Book your grooming appointment online.
+      Select multiple services and receive your
+      complete booking details directly on WhatsApp.
+    </p>
+
+    <a href="#booking" class="btn red" onclick="closePopup()">
+      BOOK APPOINTMENT →
+    </a>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="container nav">
+
+    <a href="#home" class="logo">
+      ✂ LUKKY <span>HAIR SALOON</span>
+    </a>
+
+    <div class="menu" onclick="toggleMenu()">☰</div>
+
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About Us</a>
+      <a href="#booking">Book Online</a>
+      <a href="#contact">Contact</a>
+      <a href="#booking" class="book-btn">BOOK NOW</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="tag">
+        WADALA · MUMBAI
+      </div>
+
+      <h1>
+        LOOK <span>SHARP.</span><br>
+        FEEL <span>CONFIDENT.</span>
+      </h1>
+
+      <p>
+        Professional men's grooming in Wadala.
+        Book your haircut, beard grooming, facial
+        and more in just a few clicks.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#booking" class="btn red">
+          BOOK YOUR SLOT →
+        </a>
+
+        <a href="#services" class="btn outline">
+          VIEW SERVICES
+        </a>
+      </div>
+
+      <div class="trust">
+        <span>✓ Easy Online Booking</span>
+        <span>✓ Multiple Services</span>
+        <span>✓ Instant WhatsApp Bill</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+
+  <div class="container">
+
+    <div class="section-title">
+      <small>THE ESSENTIALS</small>
+      <h2>OUR <span>SERVICES</span></h2>
+    </div>
+
+    <div class="service-grid">
+
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85">
+
+        <div class="service-content">
+          <h3>HAIR CUTTING</h3>
+          <p>Professional, clean and stylish haircut.</p>
+
+          <div class="price-row">
+            <div class="price">₹70</div>
+            <button class="add-btn" onclick="selectService('Hair Cutting',70)">
+              ADD +
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=85">
+
+        <div class="service-content">
+          <h3>BEARD GROOMING</h3>
+          <p>Shape, trim and professional beard finishing.</p>
+
+          <div class="price-row">
+            <div class="price">₹50</div>
+            <button class="add-btn" onclick="selectService('Beard Grooming',50)">
+              ADD +
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=85">
+
+        <div class="service-content">
+          <h3>FACIAL</h3>
+          <p>Fresh and clean facial grooming service.</p>
+
+          <div class="price-row">
+            <div class="price">₹50</div>
+            <button class="add-btn" onclick="selectService('Facial',50)">
+              ADD +
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=900&q=85">
+
+        <div class="service-content">
+          <h3>OTHER SERVICE</h3>
+          <p>Enter your own additional service requirement.</p>
+
+          <div class="price-row">
+            <div class="price">CUSTOM</div>
+            <button class="add-btn" onclick="document.getElementById('otherService').focus()">
+              BOOK +
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+
+  <div class="container booking-grid">
+
+    <div class="booking-intro">
+
+      <div class="tag">ONLINE APPOINTMENT</div>
+
+      <h2>
+        BOOK YOUR<br>
+        <span>APPOINTMENT.</span>
+      </h2>
+
+      <p>
+        Choose multiple services, pick your date and time,
+        then send your booking bill directly to WhatsApp.
+      </p>
+
+      <div class="steps">
+
+        <div class="step">
+          <strong>01</strong>
+          <span>
+            <b>SELECT</b><br>
+            Choose one or more services.
+          </span>
+        </div>
+
+        <div class="step">
+          <strong>02</strong>
+          <span>
+            <b>CHECK</b><br>
+            Your estimated total updates live.
+          </span>
+        </div>
+
+        <div class="step">
+          <strong>03</strong>
+          <span>
+            <b>SEND</b><br>
+            Open WhatsApp with your booking bill.
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <form class="form" id="bookingForm">
+
+      <h3>BOOKING DETAILS</h3>
+
+      <div class="fields">
+
+        <label>
+          CUSTOMER NAME *
+          <input id="customerName" required placeholder="Your full name">
+        </label>
+
+        <label>
+          MOBILE NUMBER *
+          <input
+            id="mobile"
+            required
+            maxlength="10"
+            inputmode="numeric"
+            placeholder="10-digit mobile number"
+          >
+        </label>
+
+        <label>
+          BOOKING DATE *
+          <input id="bookingDate" type="date" required>
+        </label>
+
+        <label>
+          BOOKING TIME *
+          <input id="bookingTime" type="time" required>
+        </label>
+
+      </div>
+
+      <div class="checkboxes">
+
+        <label>Select Services *</label>
+
+        <label class="checkbox">
+          <input
+            type="checkbox"
+            value="Hair Cutting"
+            data-price="70"
+          >
+          <span>Hair Cutting</span>
+          <b>₹70</b>
+        </label>
+
+        <label class="checkbox">
+          <input
+            type="checkbox"
+            value="Beard Grooming"
+            data-price="50"
+          >
+          <span>Beard Grooming</span>
+          <b>₹50</b>
+        </label>
+
+        <label class="checkbox">
+          <input
+            type="checkbox"
+            value="Facial"
+            data-price="50"
+          >
+          <span>Facial</span>
+          <b>₹50</b>
+        </label>
+
+      </div>
+
+      <label id="otherService">
+        OTHER SERVICE
+        <input
+          id="otherName"
+          placeholder="Service name"
+        >
+      </label>
+
+      <label>
+        CUSTOM PRICE ₹
+        <input
+          id="otherPrice"
+          type="number"
+          min="0"
+          placeholder="0"
+        >
+      </label>
+
+      <label>
+        SPECIAL NOTE
+        <textarea
+          id="specialNote"
+          rows="3"
+          placeholder="Any special request?"
+        ></textarea>
+      </label>
+
+      <div class="bill">
+
+        <strong>SELECTED SERVICES</strong>
+
+        <div id="billItems">
+          No services selected.
+        </div>
+
+        <div class="total">
+          <span>ESTIMATED TOTAL</span>
+          <strong id="total">₹0</strong>
+        </div>
+
+      </div>
+
+      <div class="error" id="error"></div>
+
+      <button class="whatsapp" type="submit">
+        GENERATE BILL & SEND ON WHATSAPP →
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+  <div class="container about-grid">
+
+    <img
+      src="https://images.unsplash.com/photo-1622288432450-277d0fef5ed6?auto=format&fit=crop&w=1200&q=85"
+      alt="Men's grooming"
+    >
+
+    <div>
+
+      <small class="tag">THE LUKKY STANDARD</small>
+
+      <h2>
+        MORE THAN A HAIRCUT.<br>
+        <span>YOUR GROOMING ROUTINE.</span>
+      </h2>
+
+      <p>
+        Lukky Hair Saloon provides professional men's grooming
+        services in Wadala, Mumbai. From a quick haircut to
+        beard grooming and facial care, choose exactly what
+        you need and book everything in one simple appointment.
+      </p>
+
+      <ul>
+        <li>✦ Multiple Services in One Booking</li>
+        <li>✦ Easy Date and Time Selection</li>
+        <li>✦ Instant Booking Summary</li>
+      </ul>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+  <div class="container contact-grid">
+
+    <div class="contact-box">
+      <small class="tag">LOCATION</small>
+      <h3>WADALA, MUMBAI</h3>
+      <p>
+        Professional men's grooming with easy
+        online appointment booking.
+      </p>
+    </div>
+
+    <div class="contact-box dark">
+      <small class="tag">WHATSAPP BOOKING</small>
+      <h3>+91 81281 77882</h3>
+      <a href="https://wa.me/918128177882" target="_blank">
+        CHAT ON WHATSAPP →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+
+  <div class="container">
+
+    <small class="tag">READY WHEN YOU ARE</small>
+
+    <h2>
+      YOUR NEXT GREAT LOOK<br>
+      <span>STARTS WITH ONE BOOKING.</span>
+    </h2>
+
+    <a href="#booking" class="btn yellow-btn">
+      BOOK ONLINE NOW →
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="container footer">
+
+    <div>
+      <div class="logo">
+        ✂ LUKKY <span>HAIR SALOON</span>
+      </div>
+
+      <p>
+        Professional men's grooming and easy online
+        appointment booking in Wadala, Mumbai.
+      </p>
+    </div>
+
+    <div>
+      <h4>QUICK LINKS</h4>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#booking">Book Online</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div>
+      <h4>BOOKING INFORMATION</h4>
+      <p>📍 Wadala, Mumbai</p>
+      <p>💬 +91 81281 77882</p>
+    </div>
+
+  </div>
+
+  <div class="developer">
+    Develop By IFTEKHAR | Wadala - Mumbai
+  </div>
+
+</footer>
+
+<script src="js/app.js"></script>
+
+
+</body>
+</html>
